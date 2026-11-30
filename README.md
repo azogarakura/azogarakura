@@ -73,6 +73,4 @@ I can write the engine *and* design the assets that go in it.
 
 </details>
 
-<p align="center">
-  <a href="https://skyline.github.com/azogarakura/2026">🏙️ View my contributions in interactive 3D</a>
-</p>
+<p align="center"><sub>🏙️ This city rebuilds itself nightly via GitHub Actions</sub></p>
