@@ -57,8 +57,8 @@ I can write the engine *and* design the assets that go in it.
 ### 🌆 My year as a city
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
-  <img alt="3D skyline of my GitHub contributions — one building per day" src="profile-3d-contrib/profile-green.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azogarakura/azogarakura/main/profile-3d-contrib/profile-night-rainbow.svg" />
+  <img alt="3D skyline of my GitHub contributions — one building per day" src="https://raw.githubusercontent.com/azogarakura/azogarakura/main/profile-3d-contrib/profile-green.svg" />
 </picture>
 
 ---
