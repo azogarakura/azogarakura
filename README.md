@@ -18,8 +18,6 @@ I can write the engine *and* design the assets that go in it.
 <p align="center">
   <a href="https://www.linkedin.com/in/elijah-rei-bicomong-88277631b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:elireizarabico@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
-  <a href="https://www.instagram.com/kura_azogara/"><img src="https://img.shields.io/badge/Art_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="My traditional art on Instagram"></a>
-  <a href="https://azogarakura.github.io/azogara/projects.html"><img src="https://img.shields.io/badge/Web_Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Web portfolio"></a>
 </p>
 
 ---
@@ -68,7 +66,7 @@ I can write the engine *and* design the assets that go in it.
 <details>
 <summary>🎨 Beyond code — art & video</summary>
 
-- ✏️ Traditional pencil & carving art → [@kura_azogara](https://www.instagram.com/kura_azogara/)
+- ✏️ Traditional pencil & carving art
 - 🎬 Lead editor, Mr. & Mrs. KLD 2023 opening film → [watch the reel](https://drive.google.com/file/d/1-TJE1DYzJIifhWT-cUkxrPuwb4Zrxwyc/view)
 - 🖌️ Posters & pubmats for university IS Week events
 - 🎤 Seminar facilitator, Global Warming Update (KLD)
